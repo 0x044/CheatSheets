@@ -1,11 +1,9 @@
 # 🟠 Apache Kafka CLI Commands — Cheat Sheet
 
-> **Target:** Kafka 3.x+ (KRaft-compatible, `--bootstrap-server` only — no ZooKeeper flags)
-> **Auth:** SASL_SSL — every command references `client_sasl.properties`
+> **Target:** Kafka 3.x+ (KRaft-compatible, `--bootstrap-server`)
+> **Auth:** SASL_SSL — command references `client_sasl.properties`
 
 ---
-
-## 📌 Prerequisites
 
 ### `client_sasl.properties` (sample)
 
